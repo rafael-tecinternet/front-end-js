@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sintaxe Geral do JS</title>
+</head>
+<body>
+    <h1>Começando com a linguagem</h1>
+
+    <script>
+        // comando de saída para o console
+        console.log("Olá mundo! ");
+        /* Manipulação de dados em memória */
+        //Variável: palavra-chave let
+        let ano = 2026;
+        //constante: palavra-chave const
+        const aluno = "Ozzy Osbourne";
+        console.log(ano);
+        console.log(aluno);
+        // reatrinuindo (varável permite)
+        // ano = 2027;
+        console.log(ano);
+        // constante não permite mudança de valor
+        // aluno = "Dio";
+        /* Declarar variáveis sem atribuição */
+        let test1, test2, test3;
+        console.log(test1);
+        test1 = "agora tem alguma coisa aqui";
+        console.log(test1);
+        
+        let numero1 = 30;
+        let numero2 = 25;
+        let soma = numero1 + numero2;
+        console.log(soma);
+        let subtracao = numero1 - numero2;
+        console.log(subtracao);
+        let multiplicacao = numero1 * numero2;
+        console.log(multiplicacao);
+        let divisao = numero1 / numero2;
+        console.log(divisao);
+
+        /* Cálculo com mais de uma operação */
+        let a = 100;
+        let b = 200;
+        let c = 300;
+        // Forçamos primeiro a operação entre parênteses
+        let media = (a + b + c) / 3;
+        console.log(media);
+        /* Saída de dados personalizada */
+
+        // Concatenação: modo tradicional, antigo
+        console.log(
+            aluno + " está estudando programação no ano de " + ano + "."
+        );
+        // Montando uma variável baseada em variável/constante e texto
+        let frase = aluno + " esta no ano letivo de " + ano;
+        console.log(frase);
+        // Template string/literal: modo moderno
+        console.log(
+            `${aluno} está estudando programação no ano de ${ano}.` 
+        );
+        // Para rock 'n' roll, precisa ser aspa dupla na string
+        let estiloMusical = "rock 'n' roll"
+        // Dá pra usar "escape" de caracter (barra invertida)
+        let estiloMusicalv2 = "rock \'n\' roll";
+        // Usando Template string, temos mais liberdade de uso desses caracteres 
+        let estiloMusicalv3 = `rock 'n' roll`;
+        let estiloMusicalv4 = `rock "n" roll`;
+        
+        
+
+        
+        
+    </script>
+</body>
+</html>
