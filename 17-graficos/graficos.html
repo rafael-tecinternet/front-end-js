@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gráficos com Chart.js</title>
+
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, sans-serif;
+            background: #f4f4f4;
+            text-align: center;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+        }
+
+        .graficos {
+            max-width: 1000px;
+            margin: auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        .grafico-container {
+            background: #fff;
+            padding: 1rem;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Gráficos com Chart.js</h1>
+    <p>Site oficial: <a href="https://www.chartjs.org/" target="_blank">https://www.chartjs.org/</a></p>
+
+    <div class="graficos">
+        <div class="grafico-container">
+            <canvas id="graficoBarras"></canvas>
+        </div>
+
+        <div class="grafico-container">
+            <canvas id="graficoPizza"></canvas>
+        </div>
+    </div>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+
+    <script>
+        Chart.register(ChartDataLabels);
+        // 📊 Dados do gráfico de barras (ex: vendas mensais)
+        const graficoBarras = document.querySelector('#graficoBarras');
+        new Chart(graficoBarras, {
+            type: 'bar',
+            data: {
+                labels: ['Jan', 'Fev', 'Mar', 'Abr', 'Mai'],
+                datasets: [{
+                    label: 'Vendas (R$)',
+                    data: [1200, 1900, 900, 1500, 2200],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    datalabels: {
+                        anchor: 'end',
+                        align: 'top',
+                        color: '#000',
+                        font: {
+                            weight: 'bold'
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+
+        // 🥧 Dados do gráfico de pizza (ex: participação por categoria)
+        const graficoPizza = document.querySelector('#graficoPizza');
+        new Chart(graficoPizza, {
+            type: 'doughnut', // pie para gráfico de pizza, doughnut para gráfico de rosca
+
+            data: {
+                labels: ['Eletrônicos', 'Roupas', 'Alimentos', 'Outros'],
+                datasets: [{
+                    label: 'Categorias',
+                    data: [35, 25, 20, 20]
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    datalabels: {
+                        color: '#000',
+                        formatter: (value) => value + '%',
+                        font: {
+                            weight: 'bold'
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria com SimpleLightbox</title>
+    <!-- Importando CSS da lib SimpleLightbox -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simplelightbox@2.14.3/dist/simple-lightbox.min.css">
+    <!-- Sempre deixe o seu CSS por último -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Galeria de Fotos usando a lib SimpleLightbox</h1>
+    <p>Site oficial: <a href="https://simplelightbox.js.org/" target="_blank">SimpleLightbox</a></p>
+
+    <div class="galeria">
+        <a href="imagens/grande1.jpg" title="A serenidade dos campos verdes"><img src="imagens/thumb1.jpg" alt="imagem-galeria1"></a>
+        <a href="imagens/grande2.jpg" title="Ceu estrelado de Orion"><img src="imagens/thumb2.jpg" alt="imagem-galeria2"></a>
+        <a href="imagens/grande3.jpg" title="A grande praia sem humanos"><img src="imagens/thumb3.jpg" alt="imagem-galeria3"></a>
+        <a href="imagens/grande4.jpg" title="O primeiro trem"><img src="imagens/thumb4.jpg" alt="imagem-galeria4"></a>
+        <a href="imagens/grande5.jpg" title="A Lua de sangue"><img src="imagens/thumb5.jpg" alt="imagem-galeria5"></a>
+        <a href="imagens/grande6.jpg" title="A montanha da grande guerra"><img src="imagens/thumb6.jpg" alt="imagem-galeria6"></a>
+    </div>
+    <!-- Importação do JS da lib SimpleLightbox -->
+    <script src="https://cdn.jsdelivr.net/npm/simplelightbox@2.14.3/dist/simple-lightbox.min.js"></script>
+    <!-- Referência do seu script personalizado (sempre por último) -->
+    <script src="galeria.js"></script>
+</body>
+
+</html>

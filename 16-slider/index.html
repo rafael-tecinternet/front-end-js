@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slider com Splide</title>
+  <!-- Importação do CSS da lib SlideJS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+  <!-- Nosso CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Slider de conteúdo usando a lib Splide</h1>
+  <p>Site oficial: <a href="https://splidejs.com/" target="_blank">https://splidejs.com/</a></p>
+
+  
+  <div class="slider splide">
+    <div class="splide__track">
+      <ul class="splide__list">
+        <li class="splide__slide">
+          <figure>
+            <img src="imagens/slider-foto01.jpg" alt="imagem-carrocel">
+            <figcaption>Imagem bonita da cidadade</figcaption>
+          </figure>
+        </li>
+        <li class="splide__slide">
+          <figure>
+            <img src="imagens/slider-foto02.jpg" alt="imagem-carrocel">
+            <figcaption>Prédio e Natureza</figcaption>
+          </figure>
+        </li>
+        <li class="splide__slide">
+          <figure>
+            <img src="imagens/slider-foto03.jpg" alt="imagem-carrocel">
+            <figcaption>Raio na cidade</figcaption>
+          </figure>
+        </li>
+        <li class="splide__slide">
+          <figure>
+            <img src="imagens/slider-foto04.jpg" alt="imagem-carrocel">
+            <figcaption>Prédio na noite</figcaption>
+          </figure>
+        </li>
+		</ul>
+  </div>
+  </div>
+  <!-- Importação do JS da lib SlideJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+  <script src="slider.js"></script>
+</body>
+
+</html>
